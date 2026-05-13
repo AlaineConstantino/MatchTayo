@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "652197165455",
+    "project_id": "datingapp-1dfe9",
+    "storage_bucket": "datingapp-1dfe9.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:652197165455:android:286c1af48c0628b4cbf3fa",
+        "android_client_info": {
+          "package_name": "com.example.constantino_fl2"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDk7cWUTkdymCLngffouGBCllDOUzx-D7Y"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:652197165455:android:dffd30f3ef8b65b1cbf3fa",
+        "android_client_info": {
+          "package_name": "com.example.constantino_fl3"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDk7cWUTkdymCLngffouGBCllDOUzx-D7Y"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
